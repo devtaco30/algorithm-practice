@@ -12,8 +12,8 @@
 
 |커리큘럼|문제|난이도|상태|코드 링크|
 |---|---|---|---|---|
-|[Trail 3 / 정렬 / 병합 정렬](https://www.codetree.ai/trail-info/novice-high/)|[[Challenge]병합 정렬 구현](https://www.codetree.ai/trails/complete/curated-cards/challenge-implement-merge-sort/)|어려움|Solved|[링크](https://github.com/devtaco30/algorithm-practice/blob/main/260315/%EB%B3%91%ED%95%A9%20%EC%A0%95%EB%A0%AC%20%EA%B5%AC%ED%98%84/implement-merge-sort.java)|
-|[Trail 3 / 정렬 / 퀵 정렬](https://www.codetree.ai/trail-info/novice-high/)|[[Challenge]퀵 정렬 구현](https://www.codetree.ai/trails/complete/curated-cards/challenge-implement-quick-sort/)|어려움|Solved|[링크](https://github.com/devtaco30/algorithm-practice/blob/main/260315/%ED%80%B5%20%EC%A0%95%EB%A0%AC%20%EA%B5%AC%ED%98%84/implement-quick-sort.java)|
+|[Trail 3 / 정렬 / 병합 정렬](https://www.codetree.ai/trail-info/novice-high/)|[[Challenge]병합 정렬 구현](https://www.codetree.ai/trails/complete/curated-cards/challenge-implement-merge-sort/)|어려움|Solved|[링크](https://github.com/devtaco30/algorithm-practice/blob/main/archive/260315/%EB%B3%91%ED%95%A9%20%EC%A0%95%EB%A0%AC%20%EA%B5%AC%ED%98%84/implement-merge-sort.java)|
+|[Trail 3 / 정렬 / 퀵 정렬](https://www.codetree.ai/trail-info/novice-high/)|[[Challenge]퀵 정렬 구현](https://www.codetree.ai/trails/complete/curated-cards/challenge-implement-quick-sort/)|어려움|Solved|[링크](https://github.com/devtaco30/algorithm-practice/blob/main/archive/260315/%ED%80%B5%20%EC%A0%95%EB%A0%AC%20%EA%B5%AC%ED%98%84/implement-quick-sort.java)|
 
 
 <br />
